@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<!-- saved from url=(0026)https://metromapmaker.com/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Make the Metro map of your dreams: create your own metro maps, save them, and share with friends!">
+
+    
+    <meta property="og:title" content="Metro Map Maker">
+    
+    <meta property="og:site_name" content="Metro Map Maker">
+    <meta property="og:url" content="https://metromapmaker.com">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Make the Metro map of your dreams: create your own metro maps, save them, and share with friends!">
+    
+    <meta property="og:image" content="https://metromapmaker.com/static/assets/metromapmaker.png?version=3">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="https://metromapmaker.com">
+    <meta name="twitter:title" content="Metro Map Maker">
+    <meta name="twitter:description" content="Make the Metro map of your dreams: create your own metro maps, save them, and share with friends!">
+    <meta name="twitter:image:src" content="https://metromapmaker.com/static/assets/metromapmaker.png?version=3">
+    
+
+    <title>
+      
+      Metro Map Maker
+    </title>
+
+    <link rel="icon" href="https://metromapmaker.com/static/assets/favicon.ico?version=2">
+    <link rel="stylesheet" href="./railways_files/metromapmaker.css">
+
+  <script async="" src="./railways_files/js"></script><script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-24QX9VFLRV');
+  </script></head>
+
+  <!-- Google tag (gtag.js) -->
+  
+  
+
+<body>
+
+<a name="top"></a>
+
+
+
+<div id="main-container" class="container-fluid">
+
+  <div id="mobile-header" class="visible-xs text-left row" style="">
+    <div class="col-lg-10 col-offset-1">
+      
+      <h3><span class="M mobile">M</span>etro <span class="M mobile">M</span>ap <span class="M mobile">M</span>aker</h3>
+      <h5>Make the Metro map of your dreams, save, and share with friends!</h5>
+      <div id="mobile-browse">
+        <fieldset>
+          <legend>Browse Maps created by visitors like you</legend>
+            <a href="https://metromapmaker.com/gallery/" class="width-100">
+              <button class="styled styling-blueline width-100 mobile-browse">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#postage-heart"></use></svg>
+                <span class="button-label">My Favorites</span>
+              </button>
+            </a>
+            <a href="https://metromapmaker.com/calendar/" class="width-100">
+              <button class="styled styling-blueline width-100 mobile-browse">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#calendar-date"></use></svg>
+                <span class="button-label">All Maps by Date</span>
+              </button>
+            </a>
+            <a href="https://metromapmaker.com/city/" class="width-100">
+              <button class="styled styling-blueline width-100 mobile-browse">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#pin-map"></use></svg>
+                <span class="button-label">All Maps by City</span>
+              </button>
+            </a>
+            <a href="https://blog.metromapmaker.com/" class="width-100">
+              <button class="styled styling-greenline width-100 mobile-browse">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#newspaper"></use></svg>
+                <span class="button-label">What's new in MMM</span>
+              </button>
+            </a>
+          
+            <div id="favorite-maps" class="width-100">
+              <p>Some of my favorites include:</p>
+              <div class="text-center">
+              
+                <div>
+                  <a href="https://metromapmaker.com/map/g5yJCAXl">
+                    <img src="data:image/png;base64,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" class="img-responsive center-block" alt="Europe" title="Europe">
+                    <h4>Europe</h4>
+                  </a>
+                </div>
+              
+                <div>
+                  <a href="https://metromapmaker.com/map/II6zK21G">
+                    <img src="data:image/png;base64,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" class="img-responsive center-block" alt="Los Angeles" title="Los Angeles">
+                    <h4>Los Angeles</h4>
+                  </a>
+                </div>
+              
+                <div>
+                  <a href="https://metromapmaker.com/map/J4PO6zmJ">
+                    <img src="data:image/png;base64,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" class="img-responsive center-block" alt="Barcelona" title="Barcelona">
+                    <h4>Barcelona</h4>
+                  </a>
+                </div>
+              
+              </div>
+            </div> <!-- #favorite-maps -->
+          
+        </fieldset>
+      </div>
+
+      <h5 id="mobile-compatibility-warning" class="visible-xs">This works best on desktop; some features may not work as well if you are on a mobile device.</h5>
+      <div style="display: flex;gap: 1rem;margin-bottom: 1rem;">
+        <button id="try-on-mobile" class="styled styling-silverline visible-xs">Edit this map anyway</button>
+        <button id="i-am-on-desktop" class="styled styling-redline visible-xs">I am on desktop</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="canvas-container" class="col-md-9 col-lg-10" style="width: 1440px; height: 1440px;">
+    
+    <canvas id="metro-map-canvas" width="3600" height="3600"></canvas>
+    <canvas id="metro-map-stations-canvas" width="3600" height="3600"></canvas>
+    <div id="color-canvas-container"><canvas id="metro-map-color-canvas-0896d7" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-000000" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-bd1038" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-f0ce15" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-bcf04c" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-9768ee" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-a2a2a2" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-df8600" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-cfe4a7" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-2b12ed" class="hidden" width="3600" height="3600"></canvas><canvas id="metro-map-color-canvas-dd1da0" class="hidden" width="3600" height="3600"></canvas></div>
+    <canvas id="grid-canvas" width="3600" height="3600"></canvas>
+    <canvas id="hover-canvas" width="3600" height="3600"></canvas>
+    <canvas id="ruler-canvas" width="3600" height="3600"></canvas>
+    <a id="metro-map-image-download-link" rel="noopener" target="_blank"></a>
+    <img id="metro-map-image" class="img-responsive" alt="">
+  </div>
+
+  <div id="controls" class="col-md-3 col-lg-2 text-left hidden-xs">
+    <h3 id="title" style="color: rgb(0, 0, 0);"><span class="M" style="background-color: rgb(0, 0, 0);">M</span>etro<span class="M" style="background-color: rgb(0, 0, 0);">M</span>ap<span class="M" style="background-color: rgb(0, 0, 0);">M</span>aker</h3>
+    <h3 id="autosave-indicator"></h3>
+
+    <!-- Area where I can put maintenance or similar announcements -->
+    <div id="announcement"><h4 id="announce-whats-new" style="text-align: left;">Version 7.1 adds <a href="https://blog.metromapmaker.com/metro-map-maker-v7-1-is-live/">so many new features</a>! If you <a href="https://blog.metromapmaker.com/metro-map-maker-v7-1-is-live/">sign up for free email updates</a> you can be the first to know about new releases, or <span id="close-announcement-2025-01-15" class="close-announcement" style="text-decoration: underline; cursor: pointer;">close this message</span>.</h4></div>
+
+    <div id="toolbox">
+
+      <button id="tool-line" class="has-tooltip styled styling-redline draw-rail-line width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Draw a rail line on the grid (Keyboard shortcut: D)" style="background-color: rgb(221, 29, 160);">
+          <svg id="tool-line-icon-pencil" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#pencil"></use></svg>
+          <span id="tool-line-caption-draw" class="button-label"><b><u>D</u></b>raw</span>
+
+          <svg id="tool-line-icon-paint-bucket" width="16" height="16" style="display: none;"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#paint-bucket"></use></svg>
+          <span id="tool-line-caption-fill" class="button-label" style="display: none;"><b><u>F</u></b>ill</span>
+      </button>
+      <div id="tool-line-options" style="display: none;">
+
+        <div id="straight-line-assist-options" class="mmm-help-setting">
+          <input id="straight-line-assist" type="checkbox" checked="true">
+          <label for="straight-line-assist" class="mmm-help-setting has-tooltip" data-toggle="tooltip" data-placement="left" title="" data-original-title="Keyboard shortcut: G">
+            Use <u>G</u>uide to draw straight lines
+          </label>
+        </div>
+        <div id="flood-fill-options" class="mmm-help-setting">
+          <input id="tool-flood-fill" type="checkbox">
+          <label for="tool-flood-fill" class="mmm-help-setting has-tooltip" data-toggle="tooltip" data-placement="left" title="" data-original-title="Keyboard shortcut: F">
+            <u>F</u>lood fill instead of draw
+          </label>
+        </div>
+
+        <div id="line-color-options" class="text-left">
+          <fieldset>
+            <legend><span class="hide-when-collapsed">Line Color</span></legend>
+            <div id="line-colors"><button id="rail-line-0896d7" class="rail-line has-tooltip" style="background-color: #0896d7;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 1">Blue Line</button><button id="rail-line-df8600" class="rail-line has-tooltip" style="background-color: #df8600;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 2">Orange Line</button><button id="rail-line-00b251" class="rail-line has-tooltip" style="background-color: #00b251;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 3">Green Line</button><button id="rail-line-a2a2a2" class="rail-line has-tooltip" style="background-color: #a2a2a2;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 4">Silver Line</button><button id="rail-line-f0ce15" class="rail-line has-tooltip" style="background-color: #f0ce15;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 5">Yellow Line</button><button id="rail-line-bd1038" class="rail-line has-tooltip" style="background-color: #bd1038;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 6">Red Line</button><button id="rail-line-9768ee" class="rail-line has-tooltip" style="background-color: #9768ee;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 7">Purple Line</button><button id="rail-line-000000" class="rail-line has-tooltip" style="background-color: #000000;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 8">Legend</button><button id="rail-line-79bde9" class="rail-line has-tooltip" style="background-color: #79bde9;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 9">Rivers</button><button id="rail-line-cfe4a7" class="rail-line has-tooltip" style="background-color: #cfe4a7;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: 0">Parks</button><button id="rail-line-dd1da0" class="rail-line has-tooltip" style="background-color: #dd1da0;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: Shift + 1">pink</button><button id="rail-line-8c2503" class="rail-line has-tooltip" style="background-color: #8c2503;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: Shift + 2">brown </button><button id="rail-line-bcf04c" class="rail-line has-tooltip" style="background-color: #bcf04c;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: Shift + 3">lime line</button><button id="rail-line-2b12ed" class="rail-line has-tooltip" style="background-color: #2b12ed;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: Shift + 4">dark blue line</button><button id="rail-line-0a6b0c" class="rail-line has-tooltip" style="background-color: #0a6b0c;" data-toggle="tooltip" title="" data-original-title="Keyboard shortcut: Shift + 5">dark green  line</button></div>
+            <div id="line-manage-options">
+              <button id="rail-line-new" class="styled styling-redline width-100">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#plus-circle"></use></svg>
+                <span>Add New Color</span>
+              </button>
+              <div id="tool-new-line-options" class="text-left" style="display: none">
+                <fieldset>
+                  <legend>Add New Color</legend>
+                  <label for="new-rail-line-color">Color</label>
+                  <input id="new-rail-line-color" type="color">
+
+                  <label for="new-rail-line-name">Name</label>
+                  <input id="new-rail-line-name" autocomplete="off" type="text" placeholder="Blue Line" maxlength="100">
+
+                  <p id="tool-new-line-errors" class="bg-danger"></p>
+                  <button id="create-new-rail-line" class="styled styling-redline width-100">Save this new color</button>
+                </fieldset>
+              </div>
+
+              <button id="rail-line-change" class="styled styling-redline width-100">
+                <span>Edit colors &amp; names</span>
+              </button>
+              <div id="tool-change-line-options" class="text-left" style="display: none;">
+                <fieldset>
+                  <legend>Edit Color</legend>
+                  <select id="tool-lines-to-change"><option>Edit which color?</option><option value="0896d7">Blue Line</option><option value="df8600">Orange Line</option><option value="00b251">Green Line</option><option value="a2a2a2">Silver Line</option><option value="f0ce15">Yellow Line</option><option value="bd1038">Red Line</option><option value="9768ee">Purple Line</option><option value="000000">Legend</option><option value="79bde9">Rivers</option><option value="cfe4a7">Parks</option><option value="dd1da0">pink</option><option value="8c2503">brown </option><option value="bcf04c">lime line</option><option value="2b12ed">dark blue line</option><option value="0a6b0c">dark green  line</option></select>
+                  <label for="change-line-color" style="display: none;">Color</label>
+                  <input id="change-line-color" type="color">
+
+                  <label for="change-line-name" style="display: none;">Name</label>
+                  <input id="change-line-name" autocomplete="off" type="text" maxlength="100">
+                  <p id="cant-save-rail-line-edits" class="bg-danger"></p>
+                  <button id="save-rail-line-edits" class="styled styling-redline width-100">Save edits to this color</button>
+                </fieldset>
+              </div>
+              <button id="rail-line-delete" class="styled styling-silverline width-100">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#trash"></use></svg>
+                <span class="button-label">Delete Unused Colors</span>
+              </button>
+            </div>
+          </fieldset>
+        </div>
+
+        <div id="line-style-options" class="text-left">
+          <fieldset>
+            <legend>Line Size <span class="hide-when-collapsed">(Keyboard shortcut: W)</span></legend>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-width active-mapstyle" data-linewidth="100">
+                <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_width_100"></use></svg></span>
+                <span class="style-description">100%</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-width " data-linewidth="75.0">
+                <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_width_75.0"></use></svg></span>
+                <span class="style-description">75%</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-width " data-linewidth="50.0">
+                <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_width_50.0"></use></svg></span>
+                <span class="style-description">50%</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-width " data-linewidth="25.0">
+                <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_width_25.0"></use></svg></span>
+                <span class="style-description">25%</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-width " data-linewidth="12.5">
+                <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_width_12.5"></use></svg></span>
+                <span class="style-description">12.5%</span>
+              </button>
+            
+          </fieldset>
+          <fieldset>
+            <legend>Line Style <span class="hide-when-collapsed">(Keyboard shortcut: Q)</span></legend>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style active-mapstyle" data-linestyle="solid">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_solid" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_solid"></use></svg></span>
+                <span class="style-description">Solid</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="dashed">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_dashed" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_dashed"></use></svg></span>
+                <span class="style-description">Dashed</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="dashed_uneven">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_dashed_uneven" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_dashed_uneven"></use></svg></span>
+                <span class="style-description">Dashed Uneven</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="dense_thin">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_dense_thin" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_dense_thin"></use></svg></span>
+                <span class="style-description">Dense Thin</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="dense_thick">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_dense_thick" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_dense_thick"></use></svg></span>
+                <span class="style-description">Dense Thick</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="dotted_dense">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_dotted_dense" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_dotted_dense"></use></svg></span>
+                <span class="style-description">Dotted Dense</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="dotted">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_dotted" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_dotted"></use></svg></span>
+                <span class="style-description">Dotted</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="dotted_square">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_dotted_square" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_dotted_square"></use></svg></span>
+                <span class="style-description">Dotted Square</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="hollow">
+                <span class="style-hover-display"><svg class="bi twotone" width="64" height="48"><use id="svgu_ls_hollow" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_hollow"></use></svg></span>
+                <span class="style-description">Hollow</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="hollow_open">
+                <span class="style-hover-display"><svg class="bi twotone" width="64" height="48"><use id="svgu_ls_hollow_open" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_hollow_open"></use></svg></span>
+                <span class="style-description">Hollow Open</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="color_outline">
+                <span class="style-hover-display"><svg class="bi " width="64" height="48"><use id="svgu_ls_color_outline" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_color_outline"></use></svg></span>
+                <span class="style-description">Color Outline</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="wide_stripes">
+                <span class="style-hover-display"><svg class="bi twotone" width="64" height="48"><use id="svgu_ls_wide_stripes" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_wide_stripes"></use></svg></span>
+                <span class="style-description">Wide Stripes</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="square_stripes">
+                <span class="style-hover-display"><svg class="bi twotone" width="64" height="48"><use id="svgu_ls_square_stripes" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_square_stripes"></use></svg></span>
+                <span class="style-description">Square Stripes</span>
+              </button>
+            
+              <button class="has-hover-preview styled styling-redline line-style-choice-style" data-linestyle="stripes">
+                <span class="style-hover-display"><svg class="bi twotone" width="64" height="48"><use id="svgu_ls_stripes" xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#line_style_stripes"></use></svg></span>
+                <span class="style-description">Stripes</span>
+              </button>
+            
+          </fieldset>
+        </div>
+      </div>
+
+      <button id="tool-station" class="has-tooltip styled styling-redline active" data-toggle="tooltip" data-placement="left" title="" data-original-title="Create a station on an existing rail line, or edit an existing station (Keyboard shortcut: S)" style="">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#pin-map"></use></svg>
+        <span class="button-label"><b><u>S</u></b>tation</span>
+      </button>
+      <div id="tool-station-options" class="text-left" style="display: none;">
+        <fieldset>
+          <legend>Add / Edit <span class="hide-when-collapsed">Station</span></legend>
+          <input id="station-coordinates-x" type="hidden" value="111">
+          <input id="station-coordinates-y" type="hidden" value="46">
+
+          <label for="station-name"><span class="hide-when-collapsed">Station</span> Name</label>
+          <input id="station-name" autocomplete="off" type="text" placeholder="Silver Spring" maxlength="255">
+
+          <div style="width: 100%;">
+            <input id="station-transfer" type="checkbox">
+            <label for="station-transfer">Transfer <span class="hide-when-collapsed">Station</span></label>
+          </div>
+
+          <label for="station-name-orientation"><span class="hide-when-collapsed">Station Name</span> Orientation</label>
+          <select id="station-name-orientation">
+            <option value="0">On the right</option>
+            <option value="180">On the left</option>
+            <option value="-45">Above-right, 45°</option>
+            <option value="45">Below-right, 45°</option>
+            <option value="-135">Above-left, 45°</option>
+            <option value="135">Below-left, 45°</option>
+            <option value="90">Above, 90°</option>
+            <option value="-90">Below, 90°</option>
+            <option value="1">Above</option>
+            <option value="-1">Below</option>
+          </select>
+
+          <label for="station-style">Style</label>
+          <select id="station-style">
+            <option value="">(Use Default)</option>
+            
+                <option value="wmata">Metro (Classic)</option>
+            
+                <option value="rect">Rectangles</option>
+            
+                <option value="rect-round">Round Rectangles</option>
+            
+                <option value="circles-thin">Circles (Thin)</option>
+            
+                <option value="circles-lg">Circles (Large)</option>
+            
+                <option value="circles-md">Circles (Medium)</option>
+            
+                <option value="circles-sm">Circles (Small)</option>
+            
+                <option value="london">London</option>
+            
+          </select>
+
+          <button id="move-station" class="has-tooltip styled styling-redline width-100 mt-3" data-toggle="tooltip" data-placement="left" title="" data-original-title="Allows you to place a station somewhere else on the map. (You must place a station on a drawn line, and it can&#39;t be placed on another station.) You can also use the arrow keys to move a station while the station menu is open, even if Move Station is off. (Keyboard shortcut: M)">
+            <span class="button-label"><b><u>M</u></b>ove station<span id="move-station-enabled">: Arrow Keys only</span></span>
+          </button>
+        </fieldset>
+      </div>
+
+      <button id="tool-eraser" class="has-tooltip styled styling-redline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Erase a drawn rail line or station (Keyboard shortcut: E)">
+        <svg id="tool-eraser-icon-eraser" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#eraser"></use></svg>
+        <span id="tool-eraser-caption-eraser" class="button-label"><b><u>E</u></b>rase</span>
+
+        <svg id="tool-eraser-icon-paint-bucket" width="16" height="16" style="display: none;"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#paint-bucket"></use></svg>
+        <span id="tool-eraser-caption-fill" class="button-label" style="font-size: 80%; display: none;">Eraser Fill</span>
+      </button>
+
+      <button id="tool-map-style" class="has-tooltip styled styling-redline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Change Style of Lines and Stations (Keyboard shortcut: Y)">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#palette"></use></svg>
+        <span class="button-label">St<b><u>y</u></b>le</span>
+      </button>
+
+      
+
+      <div id="tool-map-style-options" class="text-left" style="display: none;">
+          <fieldset>
+            <legend>Map Line Size</legend>
+            <h5>Change the line width for ALL lines at once.</h5>
+            
+            <button id="tool-map-style-line-1000" class="map-style-line styled styling-redline width-100 active-mapstyle" data-line-width-divisor="1">100%</button>
+            <button id="tool-map-style-line-750" class="map-style-line styled styling-redline width-100" data-line-width-divisor="">75%</button>
+            <button id="tool-map-style-line-500" class="map-style-line styled styling-redline width-100" data-line-width-divisor="2">50%</button>
+            <button id="tool-map-style-line-250" class="map-style-line styled styling-redline width-100" data-line-width-divisor="4">25%</button>
+            <button id="tool-map-style-line-125" class="map-style-line styled styling-redline width-100" data-line-width-divisor="8">12.5%</button>
+          </fieldset>
+          <fieldset>
+            <legend>Station Shape</legend>
+            <h5>Change the shape of all stations that don't have a specific shape.</h5>
+
+            <!-- I like the look of these buttons not having width-100 better,
+                  though it looks a little awkward when there's an odd number of options.
+            -->
+
+            
+                <button id="tool-map-style-station-wmata" class="has-hover-preview map-style-station styled styling-redline active-mapstyle" data-station-style="wmata">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-wmata"></use></svg></span>
+                  <span class="style-description">Metro (Classic)</span>
+                </button>
+            
+                <button id="tool-map-style-station-rect" class="has-hover-preview map-style-station styled styling-redline" data-station-style="rect">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-rect"></use></svg></span>
+                  <span class="style-description">Rect.</span>
+                </button>
+            
+                <button id="tool-map-style-station-rect-round" class="has-hover-preview map-style-station styled styling-redline" data-station-style="rect-round">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-rect-round"></use></svg></span>
+                  <span class="style-description">Round Rect.</span>
+                </button>
+            
+                <button id="tool-map-style-station-circles-thin" class="has-hover-preview map-style-station styled styling-redline" data-station-style="circles-thin">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-circles-thin"></use></svg></span>
+                  <span class="style-description">Circles (Thin)</span>
+                </button>
+            
+                <button id="tool-map-style-station-circles-lg" class="has-hover-preview map-style-station styled styling-redline" data-station-style="circles-lg">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-circles-lg"></use></svg></span>
+                  <span class="style-description">Circles (Large)</span>
+                </button>
+            
+                <button id="tool-map-style-station-circles-md" class="has-hover-preview map-style-station styled styling-redline" data-station-style="circles-md">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-circles-md"></use></svg></span>
+                  <span class="style-description">Circles (Medium)</span>
+                </button>
+            
+                <button id="tool-map-style-station-circles-sm" class="has-hover-preview map-style-station styled styling-redline" data-station-style="circles-sm">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-circles-sm"></use></svg></span>
+                  <span class="style-description">Circles (Small)</span>
+                </button>
+            
+                <button id="tool-map-style-station-london" class="has-hover-preview map-style-station styled styling-redline" data-station-style="london">
+                  <span class="style-hover-display"><svg class="bi" width="64" height="48"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#style-london"></use></svg></span>
+                  <span class="style-description">London</span>
+                </button>
+            
+
+            <button id="reset-all-station-styles" class="styled styling-redline width-100">Set ALL stations to 
+                  
+                  Metro (Classic)
+                </button>
+          </fieldset>
+          <fieldset>
+            <legend>Station Orientations</legend>
+            <h5 style="width: 100%;">Changes label orientation for ALL stations at once.</h5>
+            <label for="set-all-station-name-orientation-choice">Orientation</label>
+            <select id="set-all-station-name-orientation-choice">
+              <option value="0">On the right</option>
+              <option value="180">On the left</option>
+              <option value="-45">Above-right, 45°</option>
+              <option value="45">Below-right, 45°</option>
+              <option value="-135">Above-left, 45°</option>
+              <option value="135">Below-left, 45°</option>
+              <option value="90">Above, 90°</option>
+              <option value="-90">Below, 90°</option>
+              <option value="1">Above</option>
+              <option value="-1">Below</option>
+            </select>
+            <button id="set-all-station-name-orientation" class="styled styling-redline width-100">Set orientations</button>
+          </fieldset>
+      </div>
+
+      <button id="tool-move-all" class="has-tooltip styled styling-redline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Recenter your Metro map (Keyboard shortcuts: Arrow keys)">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrows-move"></use></svg>
+        <span class="button-label" style="font-size: 75%">Move map</span>
+      </button>
+      <div id="tool-move-options" class="text-left" style="">
+        <fieldset>
+          <legend>Move Map</legend>
+          <h5 id="tool-move-v1-warning" style="display: none">Be careful! If you move your map out of bounds, you'll lose your work. (In the next version of Metro Map Maker, you'll be prevented from going out of bounds.)</h5> <!-- "In the next version" is a bit of a misnomer, but hard to communicate which data model you're on since I'm trying hard to keep everything backwards-compatible -->
+          <button id="tool-move-up" class="has-tooltip styled styling-redline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Keyboard shortcut: Up arrow">
+            <span><svg class="bi" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrow-up-circle"></use></svg> Move everything up</span>
+          </button>
+          <button id="tool-move-left" class="has-tooltip styled styling-redline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Keyboard shortcut: Left arrow">
+            <span><svg class="bi" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrow-left-circle"></use></svg> Move everything left</span>
+          </button>
+          <button id="tool-move-right" class="has-tooltip styled styling-redline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Keyboard shortcut: Right arrow">
+            <span><svg class="bi" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrow-right-circle"></use></svg> Move everything right</span>
+          </button>
+          <button id="tool-move-down" class="has-tooltip styled styling-redline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Keyboard shortcut: Down arrow">
+            <span><svg class="bi" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrow-down-circle"></use></svg> Move everything down</span>
+          </button>
+        </fieldset>
+      </div>
+
+      <button id="tool-resize-all" class="has-tooltip styled styling-redline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Resize the grid, allowing you to make larger maps">
+        <svg class="bi" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrows-angle-expand"></use></svg>
+        <span class="button-label">Resize</span>
+      </button>
+      <div id="tool-resize-options" class="text-left" style="display: none;">
+        <fieldset>
+          <legend>Resize Map</legend>
+          <h5>Be careful! If your map is large and you resize it to be smaller, you'll lose your work.</h5>
+          
+            <button id="tool-resize-80" class="resize-grid styled styling-redline">
+              80x80
+            </button>
+          
+            <button id="tool-resize-120" class="resize-grid styled styling-redline">
+              120x120
+            </button>
+          
+            <button id="tool-resize-160" class="resize-grid styled styling-redline">
+              160x160
+            </button>
+          
+            <button id="tool-resize-200" class="resize-grid styled styling-redline">
+              200x200
+            </button>
+          
+            <button id="tool-resize-240" class="resize-grid styled styling-redline">
+              240x240
+            </button>
+          
+            <button id="tool-resize-360" class="resize-grid styled styling-redline">Current size (360x360)</button>
+          
+          <button id="tool-resize-stretch" class="has-tooltip stretch-grid styled styling-redline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Increase the available space between stations so you can add more stations in between." style="display: none;">Stretch Map</button>
+        </fieldset>
+      </div>
+
+      <button id="tool-undo" class="has-tooltip styled styling-redline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Undo a recent change to the map. (Keyboard shortcut: Control + Z, or Command + Z on Mac)">
+        <svg class="bi" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#undo"></use></svg>
+        <span class="button-label">Undo <span id="undo-buffer-count">(101)</span></span>
+      </button>
+      <button id="tool-redo" class="has-tooltip styled styling-redline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Redo a recent change you just undid. (Keyboard shortcut: Control + Y, or Command + Y on Mac)" disabled="">
+        <svg class="bi" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#redo"></use></svg>
+        <span class="button-label">Redo <span id="redo-buffer-count"></span></span>
+      </button>
+
+      <button id="tool-download-image" class="width-100 has-tooltip hidden-xs styled styling-blueline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Download your map to share with friends">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#file-image"></use></svg>
+        <span class="button-label">Download </span>
+      </button>
+
+      
+
+      <!-- Download button when on mobile -->
+      <button id="tool-export-canvas" class="width-100 has-tooltip visible-xs styled styling-blueline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Download your map to share with friends">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#file-image"></use></svg>
+        <span class="button-label">Download</span>
+      </button>
+
+      <div id="export-canvas-help" class="text-left" style="display: none;">
+        <fieldset>
+          <h5><b>On mobile, downloading maps works differently. Tap and hold the map to save as an image, or right click the map and click "Save Image As".</b></h5>
+          <h5>Click the "Download" button again to go back to editing your map.</h5>
+          <h5>Happy with your map? Be sure to click Save &amp; Share map and it might be <a href="https://metromapmaker.com/gallery" rel="noopener" target="_blank">featured in the gallery</a>!</h5>
+        </fieldset>
+      </div>
+
+      <button id="tool-save-map" class="width-100 has-tooltip styled styling-blueline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Save your map and create a unique, shareable URL for it.">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#save"></use></svg>
+        <span class="button-label">Save &amp; Share</span>
+      </button>
+      <div id="tool-save-options" class="text-left hide-when-collapsed" style=""><fieldset><legend>Save &amp; Share</legend><button id="hide-save-share-url" class="styling-greenline width-100">Hide sharing explanation</button><h5 style="overflow-x: hidden;" class="text-left">Map Saved! You can share your map with a friend by using this link: <a id="shareable-map-link" href="https://metromapmaker.com/map/1SidCHPy" target="_blank">metromapmaker.com/map/1SidCHPy</a></h5> <h5 class="text-left">You can then share this URL with a friend - and they can remix your map without you losing your original! <b>If you make changes to this map, click Save &amp; Share again to get a new URL.</b></h5><form id="name-map" class="text-left" style="display: none;"><input type="hidden" name="urlhash" value="1SidCHPy"><input id="naming-token" type="hidden" name="naming_token" value="cfea824e4165b423075d0b58c69ac58cfdddce6d0a4e25d78808d0a11ea519bd"><label for="name">Where is this a map of?</label><input id="user-given-map-name" type="text" name="name"><select id="user-given-map-tags" name="tags"><option value="">What kind of map is this?</option><option value="real">This is a real metro system</option><option value="speculative">This is a real place, but a fantasy map</option><option value="unknown">This is an imaginary place</option></select></form><button id="name-this-map" class="styling-blueline width-100" style="display: none;">Thanks!</button></fieldset></div>
+
+      <button id="tool-grid" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Adjust how many squares are visually grouped together on the grid, to make it easier to evenly space lines and stations. (Keyboard shortcut: H)">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#grid"></use></svg>
+        <span class="button-label">
+          S<b><u>h</u></b>ow Grid: <span id="grid-step">3</span>
+        </span>
+      </button>
+
+      <button id="tool-ruler" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="When on, shows distance between two points. Always shows x,y coordinates in the button as you move the cursor. Tip: You can use the ruler in combination with the Draw, Erase, and Station tools. (Keyboard shortcut: R)">
+        <div id="ruler-icon-xy-container">
+          <svg class="" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#ruler"></use></svg>
+        </div>
+        <span>
+            <span class="hide-when-collapsed"><b><u>R</u></b>uler: </span>
+            <span id="ruler-xy">159,99</span>
+        </span>
+      </button>
+
+      <button id="tool-eyedropper" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="When on, clicking a point on the map will switch to the Draw tool and use that point&#39;s color, line width, and line style. (Keyboard shortcut: P)">
+        <div id="ruler-icon-xy-container">
+          <svg class="" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#eyedropper"></use></svg>
+        </div>
+        <span class="button-label">
+            Eyedro<b><u>p</u></b>per
+        </span>
+      </button>
+
+      <button id="tool-look" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="When on and used with the Ruler tool, the ruler will update as you move the mouse, not just when you click. (Keyboard shortcut: K)">
+        <div id="ruler-icon-xy-container">
+          <svg class="" width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#look"></use></svg>
+        </div>
+        <span class="button-label">
+            Loo<b><u>k</u></b>
+        </span>
+      </button>
+
+      <button id="tool-zoom-in" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Zoom in. Keyboard shortcut: +">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#zoom-in"></use></svg>
+        <span class="button-label">Zoom <b>+</b></span>
+      </button>
+      <button id="tool-zoom-out" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Zoom out. Keyboard shortcut: -">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#zoom-out"></use></svg>
+        <span class="button-label">Zoom <b>-</b></span>
+      </button>
+
+      <button id="snap-controls-left" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Move all controls to the left side of the screen (Keyboard shortcut: [)">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrow-left-circle"></use></svg>
+        <span class="button-label" style="font-size: 80%;">Move controls</span>
+      </button>
+      <button id="snap-controls-right" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" style="display: none;" data-original-title="Move all controls to the right side of the screen (Keyboard shortcut: ])">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrow-right-circle"></use></svg>
+        <span class="button-label" style="font-size: 80%;">Move controls</span>
+      </button>
+
+      <button id="controls-collapse-menu" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" data-original-title="Collapse menu and only show icons. Only the most commonly-used controls and options are shown when collapsed. (Keyboard shortcut: C)">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrows-collapse-vertical"></use></svg>
+        <span class="button-label"><b><u>C</u></b>ollapse</span>
+      </button>
+
+      <button id="controls-expand-menu" class="has-tooltip styled styling-greenline" data-toggle="tooltip" data-placement="left" title="" style="display: none;" data-original-title="Expand Menu (Keyboard shortcut: C)">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#arrows-expand-vertical"></use></svg>
+      </button>
+
+      
+
+      <button id="tool-clear-map" class="has-tooltip styled styling-silverline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Be careful: this will delete your map">
+        <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#trash"></use></svg>
+        <span class="button-label">Clear map</span>
+      </button>
+
+    </div> <!-- #toolbox -->
+
+      <div id="remix">
+        <fieldset>
+          <legend>Browse &amp; Remix</legend>
+            <a href="https://metromapmaker.com/gallery/" class="width-100">
+              <button class="has-tooltip styled styling-blueline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="These are some of my favorite maps made by visitors like you">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#postage-heart"></use></svg>
+                <span class="button-label">My Favorites</span>
+              </button>
+            </a>
+            <a href="https://metromapmaker.com/calendar/" class="width-100">
+              <button class="has-tooltip styled styling-blueline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="All Metro Maps ever made by visitors like you">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#calendar-date"></use></svg>
+                <span class="button-label">All Maps by Date</span>
+              </button>
+            </a>
+            <a href="https://metromapmaker.com/city/" class="width-100">
+              <button class="has-tooltip styled styling-blueline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="All Metro Maps ever made by vistors like you, grouped by their city">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#pin-map"></use></svg>
+                <span class="button-label">All Maps by City</span>
+              </button>
+            </a>
+            
+              <a href="https://metromapmaker.com/calendar/2025/8/31/" class="width-100">
+                <button class="has-tooltip styled styling-blueline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Browse maps made today">
+                  <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#calendar-date"></use></svg>
+                  <span class="button-label">Maps made today</span>
+                </button>
+              </a>
+            
+            <a href="https://metromapmaker.com/help/" class="width-100">
+              <button class="has-tooltip styled styling-greenline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="New to Metro Map Maker? Get help on how to get started">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#life-preserver"></use></svg>
+                <span class="button-label">Help</span>
+              </button>
+            </a>
+            <a href="https://blog.metromapmaker.com/" class="width-100">
+              <button class="has-tooltip styled styling-greenline width-100" data-toggle="tooltip" data-placement="left" title="" data-original-title="Metro Map Maker blog: Behind the scenes">
+                <svg width="16" height="16"><use xlink:href="/static/assets/icons/mmm-icons.svg?version=1736952811.0732274#newspaper"></use></svg>
+                <span class="button-label">What's new in MMM</span>
+              </button>
+            </a>
+        </fieldset>
+      </div>
+
+      <div id="credits">
+        <h5>Created by <a href="https://metromapmaker.com/credits/">Shannon Turner</a></h5>
+        <h6>By using MetroMapMaker, you place maps you make in the <a href="https://en.wikipedia.org/wiki/Public_domain" rel="noopener" target="_blank">public domain</a>.</h6>
+      </div>
+
+  </div> <!-- #controls -->
+
+</div> <!-- #main-container -->
+
+
+
+  <script src="./railways_files/jquery-3.7.1.min.js.download" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  
+
+  <!--
+    For a human-readable version of the Javascript, see https://metromapmaker.com/static/js/metromapmaker.js
+  -->
+  
+    <script src="./railways_files/metromapmaker.min.js.download" async=""></script>
+  
+  <script src="./railways_files/tooltips.min.js.download" defer="defer"></script>
+  <script src="./railways_files/django-csrf.js.download" defer="defer"></script>
+  <script src="./railways_files/mmm-cheatcodes.js.download" defer="defer"></script>
+
+  <script type="text/javascript">
+    // Announcements
+    var announcementStorage = 'announcement-2025-01-15' // UPDATE THIS WHEN CHANGING THE MESSAGE
+    var announcementMessage = '<h4 id="announce-whats-new" style="text-align: left;">Version 7.1 adds <a href="https://blog.metromapmaker.com/metro-map-maker-v7-1-is-live/">so many new features</a>! If you <a href="https://blog.metromapmaker.com/metro-map-maker-v7-1-is-live/">sign up for free email updates</a> you can be the first to know about new releases,'
+    // ----- ^^^ ----- EDITABLE PORTION ----- ^^^ -----
+    announcementMessage += ' or <span id="close-' + announcementStorage + '" class="close-announcement" style="text-decoration: underline; cursor: pointer;">close this message</span>.</h4>'
+    var announcement = parseInt(window.localStorage.getItem(announcementStorage) || 0)
+    if (announcement <= 1) {
+      // They've seen it 0-2 times, show it until they've clicked hide twice
+      $('#announcement').append(announcementMessage)
+    }
+    $('body').on('click', '#close-' + announcementStorage, function() {
+      $('#announce-whats-new').remove()
+      window.localStorage.setItem(announcementStorage, announcement + 1)
+    })
+    // Evergreen How to use MMM message
+    var howToMMMCount = parseInt(window.localStorage.getItem('how-to-mmm-count') || 0)
+    if (howToMMMCount < 1) {
+      // How to make maps: only show until they've clicked hide once
+      $('#announcement').append('<h4 id="announce-how-to" style="text-align: left;"><a href="/help/">[Video] How to make maps with Metro Map Maker</a> <span id="close-how-to-mmm" class="close-announcement" style="text-decoration: underline; cursor: pointer;">Close this message</span>')
+    }
+    $('body').on('click', '#close-how-to-mmm', function() {
+      $('#announce-how-to').remove()
+      window.localStorage.setItem('how-to-mmm-count', howToMMMCount + 1)
+    })
+  </script>
+
+  
+</body></html>
